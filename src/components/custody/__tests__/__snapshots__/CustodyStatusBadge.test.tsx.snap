@@ -1,0 +1,457 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CustodyStatusBadge > renders 'ACTIVE' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--green"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-shield-check h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+          />
+          <path
+            d="m9 12 2 2 4-4"
+          />
+        </svg>
+      </span>
+      <span>
+        Active
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody is currently active.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'CANCELLED' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--gray"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ban h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M4.929 4.929 19.07 19.071"
+          />
+        </svg>
+      </span>
+      <span>
+        Cancelled
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody was cancelled before completion.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'COMPLETED' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--green"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-check h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m9 12 2 2 4-4"
+          />
+        </svg>
+      </span>
+      <span>
+        Completed
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody has been completed successfully.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'COMPLETING' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--amber"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-loader-circle h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M21 12a9 9 0 1 1-6.219-8.56"
+          />
+        </svg>
+      </span>
+      <span>
+        Completing
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody is in the completion process.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'DEPOSIT_CONFIRMED' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--teal"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-badge-check h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"
+          />
+          <path
+            d="m9 12 2 2 4-4"
+          />
+        </svg>
+      </span>
+      <span>
+        Deposit Confirmed
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody deposit has been confirmed.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'DEPOSIT_PENDING' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--blue"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-wallet h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
+          />
+          <path
+            d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+          />
+        </svg>
+      </span>
+      <span>
+        Deposit Pending
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody deposit is awaiting payment confirmation.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'DISPUTED' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--red"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-scale h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M12 3v18"
+          />
+          <path
+            d="m19 8 3 8a5 5 0 0 1-6 0zV7"
+          />
+          <path
+            d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"
+          />
+          <path
+            d="m5 8 3 8a5 5 0 0 1-6 0zV7"
+          />
+          <path
+            d="M7 21h10"
+          />
+        </svg>
+      </span>
+      <span>
+        Disputed
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        A dispute has been raised for this custody.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'EXPIRING_SOON' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--amber"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-triangle-alert h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"
+          />
+          <path
+            d="M12 9v4"
+          />
+          <path
+            d="M12 17h.01"
+          />
+        </svg>
+      </span>
+      <span>
+        Expiring Soon
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody is close to ending and requires attention.
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CustodyStatusBadge > renders 'PENDING' correctly 1`] = `
+<div>
+  <div
+    class="group relative inline-flex"
+  >
+    <span
+      class="status-badge status-badge--gray"
+    >
+      <span
+        class="status-badge__icon"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-clock h-3.5 w-3.5"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
+      </span>
+      <span>
+        Pending
+      </span>
+    </span>
+    <div
+      class="status-badge__tooltip-wrapper"
+    >
+      <div
+        class="status-badge__tooltip"
+      >
+        Custody is pending and has not started yet.
+      </div>
+    </div>
+  </div>
+</div>
+`;
